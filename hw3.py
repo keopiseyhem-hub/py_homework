@@ -3,7 +3,6 @@ from rich import print
 import requests
 
 city=input("Enter Your City Name:")
-
 geo=Nominatim(user_agent="My_app")
 location=geo.geocode(city)
 if location:
